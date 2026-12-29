@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675"  viewBox="0 0 1200 675" role="img" aria-label="Painted game scene: a rising sun drawn as a water wheel with eight clay jars, beside a mudbrick village, palm trees and a river at dawn, with a small boat carrying a lantern">
+          <defs>
+    <g id="qadus"><path d="M-6,-22 H6 L7,-16 C13.5,-12 14.5,-4 12,5 L7,22 Q6,26 2,26 H-2 Q-6,26 -7,22 L-12,5 C-14.5,-4 -13.5,-12 -7,-16 Z"/><rect x="-10" y="-29" width="20" height="7.5" rx="3"/></g>
+    <g id="dropletHub">
+      <path d="M0,-36 C6,-22 24,-8 24,9 C24,23 13,33 0,33 C-13,33 -24,23 -24,9 C-24,-8 -6,-22 0,-36 Z"/>
+    </g>
+  
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0B2E2A"/><stop offset=".42" stop-color="#17594C"/>
+              <stop offset=".68" stop-color="#7A7A52"/><stop offset=".86" stop-color="#E0A266"/>
+              <stop offset="1" stop-color="#F2C894"/>
+            </linearGradient>
+            <radialGradient id="sunDisc" cx=".5" cy=".45" r=".65">
+              <stop offset="0" stop-color="#FBE8BC"/><stop offset=".7" stop-color="#F0C87E"/><stop offset="1" stop-color="#D9A441"/>
+            </radialGradient>
+            <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2FA08A"/><stop offset=".35" stop-color="#17806E"/><stop offset="1" stop-color="#0B2E2A"/>
+            </linearGradient>
+            <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/></filter>
+            <g id="palm">
+              <path d="M0,0 C5,-58 3,-118 16,-172" fill="none" stroke="#0E3A34" stroke-width="12" stroke-linecap="round"/>
+              <g fill="none" stroke="#0E3A34" stroke-width="9" stroke-linecap="round">
+                <path d="M16,-172 C-22,-196 -58,-194 -88,-172"/>
+                <path d="M16,-172 C-8,-206 -40,-218 -72,-210"/>
+                <path d="M16,-172 C14,-210 30,-232 54,-242"/>
+                <path d="M16,-172 C44,-200 78,-204 104,-188"/>
+                <path d="M16,-172 C52,-184 84,-176 102,-152"/>
+                <path d="M16,-172 C-26,-182 -56,-168 -74,-142"/>
+              </g>
+              <circle cx="8" cy="-164" r="8" fill="#0E3A34"/><circle cx="24" cy="-162" r="7" fill="#0E3A34"/>
+            </g>
+            <g id="reed">
+              <g fill="none" stroke="#0E3A34" stroke-width="5" stroke-linecap="round">
+                <path d="M0,0 C-2,-34 -8,-58 -18,-78"/><path d="M8,0 C8,-38 12,-64 22,-84"/>
+                <path d="M-8,0 C-12,-28 -20,-46 -32,-58"/><path d="M16,0 C20,-26 30,-42 42,-52"/>
+              </g>
+              <ellipse cx="23" cy="-88" rx="5" ry="13" fill="#9E3F1D" transform="rotate(14 23 -88)"/>
+            </g>
+          </defs>
+
+          <rect width="1200" height="675" fill="url(#sky)"/>
+          <g fill="#F2E3C6">
+            <circle cx="120" cy="70" r="2.4" opacity=".85"/><circle cx="300" cy="46" r="1.8" opacity=".6"/>
+            <circle cx="470" cy="96" r="2.1" opacity=".7"/><circle cx="640" cy="58" r="1.7" opacity=".55"/>
+            <circle cx="1060" cy="66" r="2.3" opacity=".8"/><circle cx="90" cy="180" r="1.7" opacity=".5"/>
+            <circle cx="560" cy="170" r="1.6" opacity=".45"/>
+            <path d="M210 120 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity=".8"/>
+          </g>
+          <g class="drift" stroke="#0B2E2A" stroke-width="4" fill="none" stroke-linecap="round" opacity=".75">
+            <path d="M250,150 q12,-11 24,0 q12,-11 24,0"/>
+            <path d="M330,196 q9,-8 18,0 q9,-8 18,0"/>
+            <path d="M180,220 q8,-7 16,0 q8,-7 16,0"/>
+          </g>
+
+          <!-- the wheel as a rising sun -->
+          <circle cx="828" cy="316" r="246" fill="#D9A441" opacity=".16"/>
+          <g transform="translate(828,316) scale(2)">
+            <circle r="103" fill="url(#sunDisc)" stroke="#9E3F1D" stroke-width="9"/>
+            <g class="spin-slow" style="transform-origin:0 0"><g fill="#7A3B1E" transform="rotate(0) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#C4572E" transform="rotate(45) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(90) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(135) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(180) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(225) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(270) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g><g fill="#7A3B1E" transform="rotate(315) translate(0,-64) rotate(14) scale(.98)"><use href="#qadus"/></g></g>
+            <g transform="scale(.92)"><use href="#dropletHub" fill="#17806E"/><path d="M-7,-3 L11,8.5 L-7,20 Z" fill="#F8EFDB" stroke="#F8EFDB" stroke-width="5" stroke-linejoin="round"/></g>
+          </g>
+
+          <!-- far hills -->
+          <path d="M0,452 C140,398 260,420 380,446 C500,472 580,440 700,458 C860,482 1020,438 1200,462 L1200,540 L0,540 Z" fill="#17594C" opacity=".8"/>
+          <!-- village bank -->
+          <path d="M0,512 C200,478 420,506 640,496 C860,486 1040,510 1200,496 L1200,560 L0,560 Z" fill="#0E3A34"/>
+          <g transform="translate(-196,4)">
+            <rect x="596" y="428" width="118" height="78" rx="6" fill="#8A5A33"/>
+            <rect x="706" y="448" width="92" height="58" rx="6" fill="#7A4E2B"/>
+            <rect x="512" y="456" width="88" height="50" rx="6" fill="#96653A"/>
+            <path d="M612,428 a43,34 0 0 1 86,0 Z" fill="#6E4423"/>
+            <rect x="648" y="384" width="16" height="34" rx="4" fill="#6E4423"/>
+            <g fill="#F0C87E">
+              <path d="M640,506 v-30 a13,15 0 0 1 26,0 v30 Z"/>
+              <path d="M738,506 v-22 a10,12 0 0 1 20,0 v22 Z"/>
+              <path d="M544,506 v-18 a9,11 0 0 1 18,0 v18 Z"/>
+              <rect x="612" y="448" width="14" height="18" rx="7"/>
+              <rect x="682" y="448" width="14" height="18" rx="7"/>
+            </g>
+          </g>
+          <use href="#palm" transform="translate(262,520) scale(.92)"/>
+          <use href="#palm" transform="translate(1096,526) scale(1.1)"/>
+          <use href="#palm" transform="translate(1172,530) scale(.75)"/>
+          <use href="#palm" transform="translate(96,524) scale(.72)"/>
+
+          <!-- river -->
+          <path d="M0,540 C220,522 420,548 640,538 C860,528 1040,550 1200,536 L1200,675 L0,675 Z" fill="url(#river)"/>
+          <g class="shimmer" fill="#F0C87E">
+            <rect x="742" y="556" width="172" height="7" rx="3.5"/>
+            <rect x="770" y="578" width="118" height="6" rx="3" opacity=".8"/>
+            <rect x="726" y="600" width="206" height="7" rx="3.5" opacity=".65"/>
+            <rect x="782" y="626" width="96" height="6" rx="3" opacity=".5"/>
+          </g>
+          <g stroke="#BFE3D2" stroke-width="4" stroke-linecap="round" opacity=".5" fill="none">
+            <path d="M90,586 h84"/><path d="M250,622 h110"/><path d="M470,580 h76"/>
+            <path d="M980,606 h96"/><path d="M140,646 h120"/><path d="M540,640 h88"/>
+          </g>
+
+          <!-- mashoof boat with lantern -->
+          <g class="bob">
+            <path d="M238,592 C300,612 392,612 452,588 C436,622 392,638 344,638 C296,638 256,620 238,592 Z" fill="#0B2E2A"/>
+            <path d="M238,592 C300,612 392,612 452,588 L446,600 C390,622 302,622 246,602 Z" fill="#C4572E"/>
+            <circle cx="352" cy="562" r="13" fill="#0B2E2A"/>
+            <path d="M338,636 C338,606 342,584 352,574 C362,584 366,606 366,636 Z" fill="#0B2E2A"/>
+            <path d="M366,596 L404,574" stroke="#0B2E2A" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="412" cy="568" r="26" fill="#D9A441" opacity=".28"/>
+            <rect x="403" y="556" width="18" height="24" rx="5" fill="#D9A441"/>
+            <rect x="408" y="561" width="8" height="14" rx="3" fill="#FBE8BC"/>
+          </g>
+
+          <use href="#reed" transform="translate(46,676) scale(1.25)"/>
+          <use href="#reed" transform="translate(1108,678) scale(1.4)"/>
+          <use href="#reed" transform="translate(1010,680) scale(.95)"/>
+          
+        </svg>
